@@ -37,14 +37,14 @@
             this.lblDistancia = new System.Windows.Forms.Label();
             this.lblBoletos = new System.Windows.Forms.Label();
             this.pSecundario = new System.Windows.Forms.Panel();
-            this.dataGridView1 = new System.Windows.Forms.DataGridView();
+            this.dgvTabla = new System.Windows.Forms.DataGridView();
             this.distancia = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.dias = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.precio = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.pPrincipal.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.numericUpDown1)).BeginInit();
             this.pSecundario.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.dgvTabla)).BeginInit();
             this.SuspendLayout();
             // 
             // pPrincipal
@@ -135,23 +135,24 @@
             // pSecundario
             // 
             this.pSecundario.BackColor = System.Drawing.Color.DarkGray;
-            this.pSecundario.Controls.Add(this.dataGridView1);
+            this.pSecundario.Controls.Add(this.dgvTabla);
             this.pSecundario.Location = new System.Drawing.Point(319, 23);
             this.pSecundario.Name = "pSecundario";
             this.pSecundario.Size = new System.Drawing.Size(343, 191);
             this.pSecundario.TabIndex = 1;
             // 
-            // dataGridView1
+            // dgvTabla
             // 
-            this.dataGridView1.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.dataGridView1.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
+            this.dgvTabla.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.dgvTabla.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
             this.distancia,
             this.dias,
             this.precio});
-            this.dataGridView1.Location = new System.Drawing.Point(3, 3);
-            this.dataGridView1.Name = "dataGridView1";
-            this.dataGridView1.Size = new System.Drawing.Size(337, 185);
-            this.dataGridView1.TabIndex = 5;
+            this.dgvTabla.Location = new System.Drawing.Point(3, 3);
+            this.dgvTabla.Name = "dgvTabla";
+            this.dgvTabla.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
+            this.dgvTabla.Size = new System.Drawing.Size(337, 185);
+            this.dgvTabla.TabIndex = 5;
             // 
             // distancia
             // 
@@ -184,7 +185,7 @@
             this.pPrincipal.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.numericUpDown1)).EndInit();
             this.pSecundario.ResumeLayout(false);
-            ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.dgvTabla)).EndInit();
             this.ResumeLayout(false);
 
         }
@@ -199,7 +200,7 @@
         private System.Windows.Forms.NumericUpDown numericUpDown1;
         private System.Windows.Forms.TextBox txtDistancia;
         private System.Windows.Forms.Panel pSecundario;
-        private System.Windows.Forms.DataGridView dataGridView1;
+        private System.Windows.Forms.DataGridView dgvTabla;
         private System.Windows.Forms.DataGridViewTextBoxColumn distancia;
         private System.Windows.Forms.DataGridViewTextBoxColumn dias;
         private System.Windows.Forms.DataGridViewTextBoxColumn precio;
